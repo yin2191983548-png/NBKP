@@ -1,0 +1,25 @@
+Package: NBKP
+Type: Package
+Title: Beta Kernel Process Modeling with Negative Binomial Response
+Version: 0.1.0
+Author: Xueqin Li [aut, cre], Xingyue Fa [aut], Shanqing Yin [aut], Yi Zhuo [aut]
+Maintainer: Xueqin Li <934052359@qq.com>
+Description: An extension of the Beta Kernel Process (BKP) model
+    designed to handle negative binomial responses for count data
+    modeling, building upon the framework established by Zhao et al. (2025).
+License: GPL (>= 3)
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.3
+Depends:
+    R (>= 4.0.0)
+Imports:
+    stats,
+    graphics,
+    dirmult,
+    gridExtra,
+    lattice,
+    optimx,
+    tgp,
+    lhs,
+    utils
